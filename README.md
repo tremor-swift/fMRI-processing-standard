@@ -1,4 +1,4 @@
-# rsfmri-connectome-pipeline
+# Resting State fMRI Standard Processing Pipeline
 
 From raw resting-state fMRI to Fisher z connectivity matrices that are ready for graph analysis:
 fMRIPrep, then XCP-D, then one node set shared by every subject. It runs on a SLURM cluster with
@@ -608,4 +608,4 @@ the best source for the methods section. Key references:
 The code is released under the MIT License ([LICENSE](LICENSE)). fMRIPrep, XCP-D, FreeSurfer, and
 any atlas you use come under their own licenses and terms.
 
-Questions, problems, or improvements: please open an issue on this repository.
+Questions, problems, or improvements: email me.
