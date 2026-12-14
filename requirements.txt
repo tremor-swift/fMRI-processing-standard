@@ -1,0 +1,6 @@
+# For the light steps (atlas packaging, QC tables, Fisher z, group stacks, tests).
+# fMRIPrep and XCP-D run from their own containers and need none of these.
+numpy>=1.24
+pandas>=2.0
+scipy>=1.11
+nibabel>=5.0
